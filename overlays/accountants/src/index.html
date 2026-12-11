@@ -1,0 +1,63 @@
+<!--page
+title: {{siteName}}
+description: {{description}}
+robots: index, follow
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<!--include:head-->
+{{jsonLdScript}}
+</head>
+<body>
+<!--include:header-->
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <div>
+        <p class="eyebrow">Accounting practice</p>
+        <h1>{{siteName}}</h1>
+        <p class="lead">{{tagline}}</p>
+        <div class="cta-row">
+          <a class="button" href="/contact.html">Request a consultation</a>
+          <a class="button secondary" href="/what-to-bring.html">What to bring</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-labelledby="bring-title">
+        <h2 id="bring-title">Bring to your first meeting</h2>
+        <ul class="checklist">
+          <li>Photo identification</li>
+          <li>Last year's tax return</li>
+          <li>Income statements and receipts</li>
+        </ul>
+        <a class="button secondary" href="/what-to-bring.html">See the full list</a>
+      </aside>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Services</p>
+      <h2>How we can help</h2>
+      <ul class="cards">
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM8 8h6M8 12h6"/></svg></span><h3>Bookkeeping</h3><p>Keeping records organised through the year.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3 3 0 0 1 0 6M18 14a6 6 0 0 1 3 6"/></svg></span><h3>Payroll support</h3><p>Help preparing payroll for small teams.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></span><h3>Tax preparation</h3><p>Preparing and filing returns.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg></span><h3>Small business support</h3><p>Questions about records, reports and planning.</p></li>
+      </ul>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <p class="eyebrow">Getting started</p>
+      <h2>Three simple steps</h2>
+      <ol class="steps">
+        <li>Request a consultation with the form or by phone.</li>
+        <li>We confirm what you need to bring.</li>
+        <li>We agree the scope and fee in writing before work begins.</li>
+      </ol>
+    </div>
+  </section>
+</main>
+<!--include:footer-->
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "siteName": "Demo Electrical Services",
+  "tagline": "Electrical repairs, upgrades and installations for local homes and small businesses.",
+  "description": "Demo Electrical Services is a sample website that shows how a local electrician can present services, service areas and a quote request form.",
+  "siteUrl": "https://demo-trades.example",
+  "phone": "+1 555 010 0100",
+  "email": "quotes@example.com",
+  "address": "",
+  "hours": "Mon-Fri 8:00-17:00 (sample)",
+  "serviceAreas": [
+    "Sampleton",
+    "Exampleville",
+    "Northfield County (sample area)"
+  ],
+  "social": []
+}

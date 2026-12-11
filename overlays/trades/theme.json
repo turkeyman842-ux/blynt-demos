@@ -1,0 +1,9 @@
+{
+  "--color-bg": "#ffffff",
+  "--color-bg-alt": "#f1f4f8",
+  "--color-text": "#14213d",
+  "--color-muted": "#3f4a5a",
+  "--color-primary": "#9a4306",
+  "--color-primary-text": "#ffffff",
+  "--color-error": "#b00020"
+}

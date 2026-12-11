@@ -1,0 +1,36 @@
+<!--page
+title: Book an appointment
+description: Book an appointment at {{siteName}} through the salon online booking page, or contact the studio directly.
+robots: index, follow
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<!--include:head-->
+</head>
+<body>
+<!--include:header-->
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <p class="eyebrow">Appointments</p>
+      <h1>Book an appointment</h1>
+      <p class="lead">Appointments are booked on the salon's own booking page, so you see real availability.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container narrow">
+      <div class="booking-card">
+        <h2>Choose a time</h2>
+        <div class="cta-row"><a class="button" href="https://example.com/book" rel="noopener">Open the booking page (demo link)</a></div>
+        <p class="notice">On a real site this button opens the salon's own booking provider. In this demo it goes to a placeholder page.</p>
+      </div>
+      <h2>Prefer to book by phone or email?</h2>
+      <p>Contact the studio directly:</p>
+      {{contactHtml}}
+    </div>
+  </section>
+</main>
+<!--include:footer-->
+</body>
+</html>

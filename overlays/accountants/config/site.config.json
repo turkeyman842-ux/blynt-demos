@@ -1,0 +1,12 @@
+{
+  "siteName": "Demo Accounting Practice",
+  "tagline": "Bookkeeping, tax preparation and support for small businesses.",
+  "description": "Demo Accounting Practice is a sample website that shows how an accounting practice can present services, a first-meeting checklist and a consultation request.",
+  "siteUrl": "https://demo-accountants.example",
+  "phone": "+1 555 010 0300",
+  "email": "consult@example.com",
+  "address": "",
+  "hours": "Mon-Fri 9:00-17:00 (sample)",
+  "serviceAreas": [],
+  "social": []
+}

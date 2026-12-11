@@ -1,0 +1,33 @@
+
+/* Demo additions shared by every Blynt demo */
+.demo-banner { background: #1a1a1a; color: #ffffff; text-align: center; padding: 0.5rem 1rem; font-size: 0.875rem; }
+.demo-banner p { margin: 0; }
+.eyebrow { font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; color: var(--color-primary); margin: 0 0 0.5rem; }
+.page-head { background: var(--color-bg-alt); padding: 2.5rem 0 2rem; border-bottom: 1px solid #d5d9de; }
+.page-head h1 { margin-bottom: 0.5rem; }
+.page-head .lead { margin: 0; max-width: 42rem; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+.button.secondary { background: transparent; color: var(--color-primary); border: 2px solid var(--color-primary); }
+.button.secondary:hover { background: var(--color-bg-alt); filter: none; }
+.icon { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--color-bg-alt); color: var(--color-primary); margin-bottom: 0.75rem; flex: none; }
+.icon svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.cards { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.card { background: var(--color-bg); border: 1px solid #d5d9de; border-radius: var(--radius); padding: 1.25rem; transition: box-shadow 0.15s; }
+.card:hover { box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08); }
+.card h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+.card p { margin-bottom: 0; }
+.steps { list-style: none; padding: 0; counter-reset: step; max-width: 40rem; }
+.steps li { counter-increment: step; display: flex; gap: 1rem; align-items: flex-start; margin-bottom: 1rem; }
+.steps li::before { content: counter(step); flex: none; display: flex; align-items: center; justify-content: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--color-primary); color: var(--color-primary-text); font-weight: 700; }
+.area-list { columns: 2 12rem; padding-left: 1.25rem; }
+.pills { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; margin: 1rem 0; }
+.pills li { background: var(--color-bg-alt); border: 1px solid #c9d1dc; border-radius: 999px; padding: 0.45rem 1.1rem; font-weight: 600; }
+.checklist { padding-left: 1.25rem; }
+.checklist li { margin-bottom: 0.5rem; }
+.table-wrap { overflow-x: auto; border: 1px solid #d5d9de; border-radius: var(--radius); }
+.price-table { width: 100%; border-collapse: collapse; }
+.price-table caption { text-align: left; padding: 0.75rem 1rem; font-weight: 600; }
+.price-table th, .price-table td { padding: 0.85rem 1rem; text-align: left; border-top: 1px solid #d5d9de; }
+.price-table thead th { background: var(--color-bg-alt); }
+.notice { border-left: 4px solid var(--color-primary); padding: 0.75rem 1rem; background: var(--color-bg-alt); }
+.band { padding: 2.5rem 0; }

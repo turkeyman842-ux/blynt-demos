@@ -1,0 +1,24 @@
+
+/* Salon: soft, elegant, rounded */
+h1, h2, h3 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; }
+.hero { position: relative; overflow: hidden; background: #f7eef4; padding: 5rem 0 5.5rem; }
+.hero .container { position: relative; z-index: 1; }
+.hero h1 { font-size: clamp(2.5rem, 7vw, 4.4rem); font-weight: 500; line-height: 1.05; max-width: 14ch; }
+.hero .lead { max-width: 30rem; }
+@media (min-width: 48em) {
+  .hero::before { content: ""; position: absolute; width: 24rem; height: 24rem; right: -6rem; top: -7rem; border-radius: 50%; background: #ecd8e5; }
+  .hero::after { content: ""; position: absolute; width: 13rem; height: 13rem; right: 9rem; bottom: -6rem; border-radius: 50%; background: #e1c3d6; }
+}
+.button { border-radius: 999px; padding: 0.8rem 1.9rem; }
+.card { border-radius: 1.25rem; text-align: center; padding: 1.5rem 1.25rem; }
+.card .icon { margin-left: auto; margin-right: auto; width: 3.25rem; height: 3.25rem; }
+.page-head { background: #f7eef4; }
+.hours-card { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; justify-content: space-between; background: var(--color-bg); border: 1px solid #e3cfdc; border-radius: 1.25rem; padding: 1.5rem 2rem; }
+.hours-card h2 { margin: 0; }
+.hours-card p { margin: 0.25rem 0 0; font-size: 1.15rem; }
+.price-table { font-size: 1.05rem; }
+.price-table th[scope="row"] { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; font-size: 1.1rem; }
+.price-table td:last-child { font-weight: 700; color: var(--color-primary); }
+.table-wrap { border-radius: 1.25rem; }
+.booking-card { background: var(--color-bg-alt); border-radius: 1.25rem; padding: 2rem; text-align: center; }
+.booking-card .cta-row { justify-content: center; }

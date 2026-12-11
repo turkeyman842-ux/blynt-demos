@@ -1,0 +1,78 @@
+<!--page
+title: {{siteName}}
+description: {{description}}
+robots: index, follow
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<!--include:head-->
+{{jsonLdScript}}
+</head>
+<body>
+<!--include:header-->
+<main id="main">
+  <section class="hero">
+    <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="currentColor" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></div>
+    <div class="container">
+      <p class="eyebrow">Local electrician</p>
+      <h1>{{siteName}}</h1>
+      <p class="lead">{{tagline}}</p>
+      <div class="cta-row">
+        <a class="button" href="/contact.html">Request a quote</a>
+        <a class="button secondary" href="tel:+15550100100">Call now</a>
+      </div>
+    </div>
+  </section>
+  <section class="trust" aria-label="How we work">
+    <div class="container">
+      <ul>
+        <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg></span>Written quote first</li>
+        <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 12l5 5L20 7"/></svg></span>You approve scope and price</li>
+        <li><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>Call or send details online</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Services</p>
+      <h2>What we do</h2>
+      <ul class="cards">
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></span><h3>Repairs and fault finding</h3><p>Lights, sockets and circuits that stopped working.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><h3>Lighting</h3><p>New fittings, dimmers and outdoor lighting.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h3M8 12h3M8 16h3M14 8h2M14 12h2M14 16h2"/></svg></span><h3>Panel and wiring upgrades</h3><p>Safer, higher-capacity electrical supply for older properties.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9 2v5M15 2v5M7 7h10v4a5 5 0 0 1-10 0zM12 16v6"/></svg></span><h3>EV charger installation</h3><p>Home charging points installed to the property and manufacturer instructions.</p></li>
+      </ul>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <p class="eyebrow">Getting a quote</p>
+      <h2>How a quote works</h2>
+      <ol class="steps">
+        <li>Send us the details of the job with the quote form, or call.</li>
+        <li>We reply with questions or a written quote.</li>
+        <li>You approve the scope and price in writing before work starts.</li>
+      </ol>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Coverage</p>
+      <h2>Where we work</h2>
+      <ul class="pills">
+{{serviceAreasHtml}}
+      </ul>
+    </div>
+  </section>
+  <section class="band">
+    <div class="container">
+      <h2>Need electrical work done?</h2>
+      <p>Tell us about the job and we will reply with questions or a written quote.</p>
+      <div class="cta-row"><a class="button" href="/contact.html">Get a quote</a></div>
+    </div>
+  </section>
+</main>
+<!--include:footer-->
+</body>
+</html>

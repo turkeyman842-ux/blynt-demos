@@ -1,0 +1,12 @@
+{
+  "siteName": "Demo Hair Studio",
+  "tagline": "Cuts, colour and styling in a relaxed neighbourhood studio.",
+  "description": "Demo Hair Studio is a sample website that shows how a hair salon can present services, sample prices and online booking.",
+  "siteUrl": "https://demo-salon.example",
+  "phone": "+1 555 010 0200",
+  "email": "hello@example.com",
+  "address": "",
+  "hours": "Tue-Sat 9:00-17:00 (sample)",
+  "serviceAreas": [],
+  "social": []
+}

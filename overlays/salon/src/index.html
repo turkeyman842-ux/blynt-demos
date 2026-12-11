@@ -1,0 +1,49 @@
+<!--page
+title: {{siteName}}
+description: {{description}}
+robots: index, follow
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<!--include:head-->
+{{jsonLdScript}}
+</head>
+<body>
+<!--include:header-->
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Hair studio</p>
+      <h1>{{siteName}}</h1>
+      <p class="lead">{{tagline}}</p>
+      <div class="cta-row">
+        <a class="button" href="/book.html">Book an appointment</a>
+        <a class="button secondary" href="/services.html">See services and prices</a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Services</p>
+      <h2>What we offer</h2>
+      <ul class="cards">
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.6 7.4 20 18M8.6 16.6 20 6"/></svg></span><h3>Cuts and styling</h3><p>Cuts for all hair types, finished and styled.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span><h3>Colour</h3><p>From a single colour to highlights.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span><h3>Treatments</h3><p>Conditioning and repair treatments.</p></li>
+        <li class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><h3>Kids cuts</h3><p>Short, friendly appointments for children.</p></li>
+      </ul>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <div class="hours-card">
+        <div><p class="eyebrow">Opening hours</p><h2>Visit the studio</h2><p>{{hours}}</p></div>
+        <a class="button" href="/book.html">Book now</a>
+      </div>
+    </div>
+  </section>
+</main>
+<!--include:footer-->
+</body>
+</html>
